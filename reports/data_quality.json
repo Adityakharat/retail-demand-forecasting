@@ -1,0 +1,45 @@
+{
+  "raw_rows": 1067371,
+  "steps": [
+    {
+      "rule": "exact_duplicate_source_rows",
+      "removed": 34335,
+      "remaining": 1033036
+    },
+    {
+      "rule": "missing_required_value",
+      "removed": 0,
+      "remaining": 1033036
+    },
+    {
+      "rule": "non_uk_sales",
+      "removed": 84715,
+      "remaining": 948321
+    },
+    {
+      "rule": "cancelled_invoice",
+      "removed": 16291,
+      "remaining": 932030
+    },
+    {
+      "rule": "nonpositive_or_nonfinite_quantity_or_price",
+      "removed": 5992,
+      "remaining": 926038
+    },
+    {
+      "rule": "non_product_stock_code",
+      "removed": 2596,
+      "remaining": 923442
+    },
+    {
+      "rule": "incomplete_edge_weeks",
+      "removed": 29521,
+      "remaining": 893921
+    }
+  ],
+  "clean_rows": 893921,
+  "weekly_rows": 188468,
+  "products": 4830,
+  "start": "2009-12-07",
+  "end": "2011-11-28"
+}

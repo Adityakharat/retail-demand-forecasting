@@ -1,0 +1,118 @@
+{
+  "dataset": "UCI Online Retail II",
+  "source_sha256": "bcbe73b35f5b7babf197fb0cb983a11f5d9ff929078d4aa53d171b1f2df2e980",
+  "selection_cutoff_exclusive": "2011-06-20",
+  "selected_products": [
+    "84077",
+    "85123A",
+    "85099B",
+    "17003",
+    "21212",
+    "84879",
+    "22197",
+    "21977",
+    "84991",
+    "15036",
+    "84755",
+    "21232",
+    "21982",
+    "21213",
+    "22178",
+    "22616",
+    "85099F",
+    "84946",
+    "84568",
+    "71459",
+    "20725",
+    "22386",
+    "85099C",
+    "84992",
+    "21980"
+  ],
+  "validation_start": "2011-06-20",
+  "validation_end": "2011-09-05",
+  "test_start": "2011-09-12",
+  "test_end": "2011-11-28",
+  "protocol": "Rolling one-week-ahead; fixed final model; prior realised test weeks allowed as lag inputs. Not a 12-week-ahead forecast.",
+  "validation": [
+    {
+      "params": {
+        "max_leaf_nodes": 7,
+        "l2_regularization": 20
+      },
+      "metrics": {
+        "mae": 245.5166404534424,
+        "wape": 0.6469817657147738,
+        "bias_units": 2.3559427159409854,
+        "n": 300
+      }
+    },
+    {
+      "params": {
+        "max_leaf_nodes": 15,
+        "l2_regularization": 10
+      },
+      "metrics": {
+        "mae": 250.58039323159954,
+        "wape": 0.660325691028775,
+        "bias_units": 1.9515877348575457,
+        "n": 300
+      }
+    },
+    {
+      "params": {
+        "max_leaf_nodes": 15,
+        "l2_regularization": 40
+      },
+      "metrics": {
+        "mae": 249.5564447387745,
+        "wape": 0.6576273973299633,
+        "bias_units": -1.3440547926009792,
+        "n": 300
+      }
+    }
+  ],
+  "selected_params": {
+    "max_leaf_nodes": 7,
+    "l2_regularization": 20
+  },
+  "test_metrics": {
+    "ml": {
+      "mae": 273.8006406609909,
+      "wape": 0.5938846952374902,
+      "bias_units": -88.75215269093938,
+      "n": 300
+    },
+    "seasonal_naive": {
+      "mae": 476.74666666666667,
+      "wape": 1.0340828573494325,
+      "bias_units": 233.87333333333333,
+      "n": 300
+    },
+    "last_week": {
+      "mae": 308.36,
+      "wape": 0.6688453474079965,
+      "bias_units": -14.206666666666667,
+      "n": 300
+    },
+    "rolling_mean_4": {
+      "mae": 261.7025,
+      "wape": 0.56764333743041,
+      "bias_units": -31.644166666666667,
+      "n": 300
+    }
+  },
+  "interval_90": {
+    "absolute_residual_quantile": 558.4003909673278,
+    "test_coverage": 0.92,
+    "mean_width": 901.007458427186,
+    "caveat": "Exploratory pooled residual bands, not guaranteed calibrated under temporal drift; tuning and calibration share validation data."
+  },
+  "environment": {
+    "python": "3.12.14",
+    "numpy": "2.3.5",
+    "pandas": "3.0.1",
+    "scikit-learn": "1.9.1",
+    "matplotlib": "3.11.2"
+  }
+}
